@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ai-pic-assistant
+  threads:
+    virtual:
+      enabled: true # Enable Java 21 Virtual Threads for non-blocking Ollama I/O
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5-coder:7b
+          temperature: 0.0 # Zero temperature to prevent hallucinating hardware registers
+          num-ctx: 8192    # Extended context window for large datasheet chunks
