@@ -14,6 +14,8 @@ A 100% local Retrieval-Augmented Generation (RAG) chatbot built with **Java 21**
 > I knew nothing about RAGs, Spring AI, or AI-related tools beforehand—so I acted as a supervisor of technologies I didn't know, relying on my domain knowledge of the exact inputs and outputs to expect.
 > 
 > The **`AI`** did it all for me in a fraction of the time, and I was able to validate the results with my domain knowledge.
+> 
+> I used **Google Gemini** as an architecture and development co-pilot to build the foundation using **Spring Boot 4** and **Spring AI** in just a few hours, while I oversaw and corrected the hardware rules for the **PIC16F818** (such as memory banks, fuses, and non-existent registers). Within the application itself, the RAG engine runs 100% locally using **Ollama** with the `qwen2.5-coder:7b` model.
 
 ## Architecture & Tech Stack
 * **Java 21** with Virtual Threads enabled (`spring.threads.virtual.enabled=true`) for non-blocking LLM I/O.
